@@ -1,4 +1,12 @@
 
+> **Archived Legacy Baseline (v1):** This repository preserves the original Next.js 14 client-SDK implementation as a benchmark baseline. It has been re-architected from the ground up onto [`naeimDz/nextjs-mvp-template`](https://github.com/naeimDz/nextjs-mvp-template) in **[`naeimDz/shared-notes-v2`](https://github.com/naeimDz/shared-notes-v2)**.
+>
+> | Metric (Chrome DevTools, Production) | `shared-notes` (v1 Legacy) | `shared-notes-v2` (Re-Architected) |
+> | --- | --- | --- |
+> | Landing `/` LCP | `2,019 ms` | **`210 ms`** (-89.6%) |
+> | Landing `/` Initial JS (uncompressed) | `731,100 B` (`366,382 B` eager Firebase) | **`524,224 B`** (`0 B` Firebase SDK) |
+> | Unauthenticated `/dashboard` | `200 OK` + spinner + `738,220 B` JS | **`307` Edge/Proxy Redirect** (`0 B` app JS) |
+
 ✨ المميزات الرئيسية
 🔗 نظام الربط الذكي
 
